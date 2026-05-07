@@ -1050,7 +1050,7 @@ function WindParticles({ windSpeed, windDirection }: { windSpeed: number; windDi
   return (
     <points ref={pointsRef}>
       <bufferGeometry>
-        <bufferAttribute attach="attributes-position" count={COUNT} array={positions.current} itemSize={3} />
+        <bufferAttribute attach="attributes-position" args={[positions.current, 3]} />
       </bufferGeometry>
       <pointsMaterial color="#c8f0f8" size={1.8} transparent opacity={Math.min(0.8, windSpeed / 35)} sizeAttenuation />
     </points>

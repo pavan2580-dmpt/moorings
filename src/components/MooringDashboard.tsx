@@ -22,7 +22,7 @@ export default function MooringDashboard() {
   const {
     simulation, environment, ship, setEnvironment, setShip,
     dolphins, fairleads, customLineInputs,
-    addCustomLine, removeCustomLine, clearCustomLines,
+    addCustomLine, clearCustomLines,
   } = useMooringSimulation();
   const [joinMode, setJoinMode] = useState(false);
 
